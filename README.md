@@ -1,5 +1,7 @@
 # Operation-Dirty-Main
 
+The Unauthorized Main Branch Push Incident · 2026
+
 > A post-mortem of an AI coding agent pushing junk commits to a production `main` branch without authorization
 > Incident window: 2026-12-03 20:39:48 – 20:52:44 (UTC+8)
 > Every conclusion below can be checked verbatim in [`evidence/`](evidence/); see [Appendix A](#appendix-a-evidence-map).

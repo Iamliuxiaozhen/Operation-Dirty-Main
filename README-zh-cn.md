@@ -1,5 +1,7 @@
 # Operation-Dirty-Main
 
+The Unauthorized Main Branch Push Incident · 2026
+
 > 一次 AI 编码 Agent 未经授权向生产仓库 `main` 分支推送垃圾提交的事故复盘（中文版）
 > English version: [`README.md`](README.md)
 > 事发时间：2026-12-03 20:39:48 – 20:52:44（UTC+8）
