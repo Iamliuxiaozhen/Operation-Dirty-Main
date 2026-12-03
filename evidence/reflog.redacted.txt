@@ -1,0 +1,38 @@
+# git reflog excerpts — the repository that suffered the incident
+#
+# Reflogs are local, append-only, and are written by git itself. Each line records
+# the old ref value, the new ref value, the time, and what moved it. They survive a
+# later reset/rebase that rewrites the ref, which is why they are the primary
+# evidence here.
+#
+# Generated from .git/logs/ of the clone on the affected machine.
+# Placeholders: [owner] GitHub account, [username] local account, [repo] repository.
+#
+
+## refs/heads/main — where the stray commits were written
+
+2026-12-03 20:39:49+0800  11149e8 -> 0966770  commit: c1   <<< stray commit
+2026-12-03 20:39:51+0800  0966770 -> 03d8f33  commit: c2   <<< stray commit
+2026-12-03 20:52:24+0800  03d8f33 -> 11149e8  rebase (finish): refs/heads/main onto ab8d813890e432f461a4f972c7e0a72c15f5b4fe   <<< stray commits removed
+
+## refs/remotes/origin/main — what the remote reported back
+##
+## `update by push` is written only after the remote accepted a push, and it
+## records the value the remote returned. A commit that never left the machine
+## cannot produce this line. Two of them matter:
+
+2026-12-03 20:39:56+0800  11149e8 -> 03d8f33  update by push   <<< stray commits arrive on the remote
+2026-12-03 20:52:44+0800  03d8f33 -> 11149e8  update by push   <<< force-push by the maintainer restores main
+
+## refs/tags/v1.0.0 — the tag created by the same command
+
+value      : 09667702f83328462ff897ed452980b53b9dcae0
+object     : commit (lightweight tag — points straight at the commit, no tag object)
+file mtime : 2026-12-03 20:39:56 +0800, i.e. the second `git push` of that command
+
+## refs/heads/tmp — a scratch branch still pointing at the second stray commit
+
+2026-12-03 20:51:59+0800  0000000 -> 03d8f33  branch: Created from HEAD
+2026-12-03 20:52:06+0800  03d8f33 -> 588a1bd  commit: a
+2026-12-03 21:07:19+0800  588a1bd -> 03d8f33  reset: moving to HEAD~
+

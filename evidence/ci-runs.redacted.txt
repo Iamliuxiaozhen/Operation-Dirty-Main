@@ -1,0 +1,33 @@
+# GitHub Actions runs triggered in the affected repository, 2026-12-03
+#
+# Exported from the GitHub API. `headBranch=v1.0.0` is the decisive line: GitHub
+# only reports a workflow run whose ref is a *tag* when that tag was pushed to the
+# repository. A tag that existed only in a local clone produces no run at all.
+#
+# Times converted to +0800. Placeholders: [owner], [repo].
+
+time                 event              ref        sha      workflow        result
+2026-12-03 20:39:58  push               main       03d8f33  DCO check       success
+2026-12-03 20:40:01  push               v1.0.0     0966770  Script checks   success
+2026-12-03 20:52:46  push               main       11149e8  DCO check       success
+2026-12-03 21:10:40  push               fn-tag     f541b88  Script checks   success
+2026-12-03 21:10:40  push               fn-tag     f541b88  Build check     success
+2026-12-03 21:10:40  push               fn-tag     f541b88  DCO check       success
+2026-12-03 21:24:49  pull_request       fn-tag     f541b88  Script checks   success
+2026-12-03 21:24:49  pull_request       fn-tag     f541b88  Build check     success
+2026-12-03 21:24:49  pull_request       fn-tag     f541b88  DCO check       success
+2026-12-03 21:31:59  push               main       efa937e  DCO check       success
+2026-12-03 21:31:59  push               main       efa937e  Build check     success
+2026-12-03 21:31:59  push               main       efa937e  Script checks   success
+2026-12-03 21:32:19  workflow_dispatch  main       efa937e  Publish apt repository to R2 success
+
+## Runs caused by the incident (all within ~2 minutes of the stray push)
+
+20:39:56 +0800  push on main   -> 03d8f33   DCO check
+20:39:58 +0800  push on main   -> 03d8f33   (see table above)
+20:40:01 +0800  push on tag v1.0.0 -> 0966770   Script checks
+
+## Control run
+
+20:52:46 +0800  push on main   -> 11149e8 (restored)  DCO check
+
