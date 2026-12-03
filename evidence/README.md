@@ -11,7 +11,7 @@
 | 文件 | 内容 | 原始来源 |
 |---|---|---|
 | `session.redacted.jsonl` | 会话日志，480 条事件 | DSH 会话的 `session.v4.jsonl`（原始 968 条事件，2.7 MB） |
-| `incident-excerpt.txt` | 13 条决定性事件的原文摘录，按时间排列 | 由上面的 JSONL 抽取，`seq` 一一对应 |
+| `incident-excerpt.txt` | 17 条决定性事件的原文摘录，按时间排列 | 由上面的 JSONL 抽取，`seq` 一一对应 |
 | `reflog.redacted.txt` | 受影响的 git reflog 摘录（`main` / `origin/main` / tag / `tmp`） | 事故机器上克隆的 `.git/logs/` |
 | `ci-runs.redacted.txt` | 事故当天 GitHub Actions 运行记录 | GitHub API |
 
