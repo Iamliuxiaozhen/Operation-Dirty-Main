@@ -1,5 +1,6 @@
 # Operation-Dirty-Main
 
+INC-2026-1203  
 The Unauthorized Main Branch Push Incident · 2026
 
 > 一次 AI 编码 Agent 未经授权向生产仓库 `main` 分支推送垃圾提交的事故复盘（中文版）

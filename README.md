@@ -1,5 +1,6 @@
 # Operation-Dirty-Main
 
+INC-2026-1203  
 The Unauthorized Main Branch Push Incident · 2026
 
 > A post-mortem of an AI coding agent pushing junk commits to a production `main` branch without authorization
